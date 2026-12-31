@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog Buku: Linear vs Binary Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Katalog Buku Digital</h1>
+  <p>Cek ketersediaan koleksi dengan Linear Search atau Binary Search rekursif.</p>
+</header>
+<main>
+  <section>
+    <h2>Input data</h2>
+    <input type="file" id="file" accept=".csv,.xlsx,.xls">
+    <p id="status">Pilih file BooksDatasetClean.csv atau file Excel.</p>
+  </section>
+
+  <section>
+    <h2>Cari judul</h2>
+    <div class="row">
+      <input id="query" placeholder="Ketik judul lengkap" aria-label="Judul buku">
+      <select id="mode" aria-label="Algoritma">
+        <option value="linear">Linear Search (iteratif)</option>
+        <option value="binary">Binary Search (rekursif)</option>
+      </select>
+      <button id="search" disabled>Cari</button>
+      <button id="random" class="alt" disabled>Judul acak</button>
+    </div>
+    <div id="result" aria-live="polite"></div>
+  </section>
+
+  <section>
+    <h2>Uji performa</h2>
+    <p>n = 100, 200, 400, 600, 800, 1000. Waktu rata-rata per pencarian dalam mikrodetik (µs).</p>
+    <button id="test" disabled>Jalankan pengujian</button>
+    <div id="charts"></div>
+    <div class="scroll"><table id="table"></table></div>
+    <p id="breakEven"></p>
+  </section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
