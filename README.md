@@ -81,14 +81,11 @@ Tuliskan juga kebutuhan instalasi jika memakai Flask, Django, Node.js, dan lain-
 ## 6. Screenshot Aplikasi
 Simpan gambar di folder `screenshots/`, lalu tampilkan:
 
-![Tampilan utama](<img width="922" height="746" alt="Binari Search " src="https://github.com/user-attachments/assets/d2c3194d-78fb-4efd-ac75-737e2be3e782" />
-)
-![Hasil pengukuran](<img width="900" height="718" alt="data binari search" src="https://github.com/user-attachments/assets/30efef15-4963-493c-9536-bb0bc02b460d" />
-)
+![Tampilan utama](Screenshot/Foto%201.png)
+![Hasil pengukuran](Screenshot/Foto%202.png)
 
 ## 7. Grafik Perbandingan Running Time
-![Grafik running time](<img width="900" height="718" alt="data binari search" src="https://github.com/user-attachments/assets/30efef15-4963-493c-9536-bb0bc02b460d" />
-)
+![Grafik running time](Screenshot/Foto%203.png)
 
 | n (ukuran masukan) | Iteratif (ms) | Rekursif (ms) |
 Kasus	n	Linear (µs)	Binary (µs)	Linear langkah	Binary langkah
